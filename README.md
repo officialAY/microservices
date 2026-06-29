@@ -98,3 +98,8 @@ If you want to modify MongoDB connection string, you need to update *appsettings
 - [Health monitoring](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/monitor-app-health)
 - [Load balancing](https://ocelot.readthedocs.io/en/latest/features/loadbalancer.html)
 - [Testing ASP.NET Core services](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/test-aspnet-core-services-web-apps)
+
+
+# Zemoola Addition
+
+https://learn.microsoft.com/en-us/training/modules/introduction-copilot-python/5-exercise-python-web-api?ns-enrollment-type=learningpath&ns-enrollment-id=learn.github-foundations
